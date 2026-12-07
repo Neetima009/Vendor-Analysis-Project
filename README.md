@@ -62,6 +62,15 @@ Vendor-Analysis-Project/
 - Created summary tables with vendor-level metrics
 - Converted data types, handled outliers, merged lookup tables
 
+## Dataset Overview
+
+The consolidated `vendor_sales_summary.csv` dataset contains:
+
+- 10,692 records
+- 18 columns
+- 126 unique vendors
+- 10,663 unique brands
+
 ## Exploratory Data Analysis (EDA)
 
 Negative or Zero Values Detected:
@@ -92,16 +101,6 @@ Correlation Analysis:
     - Low Vendors: Mean Margin = 41.55%
 6. Hypothesis Testing: Statistically significant difference in profit margins → distinct vendor strategies
 
-
-## Dataset Overview
-
-The consolidated `vendor_sales_summary.csv` dataset contains:
-
-- 10,692 records
-- 18 columns
-- 126 unique vendors
-- 10,663 unique brands
-
 ## Final Recommendations
 
 - Diversify vendor base to reduce risk
@@ -112,16 +111,27 @@ The consolidated `vendor_sales_summary.csv` dataset contains:
 
 ## Power BI Dashboard
 
+- Power BI Dashboard shows:
+  - Vendor-wise Sales and Margins
+  - Inventory Turnover
+  - Bulk Purchase Savings
+  - Performance Heatmaps
+
 The Power BI dashboard is available in the repository as:
 
 `vendor_performance.pbix`
 
-Open the file using Microsoft Power BI Desktop to explore the dashboard.
+Note: Open the file using Microsoft Power BI Desktop to explore the dashboard.
 
+
+**Neetima Verma**  
+Data Analyst  
+📧 Email: neetima.verma099@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/neetima-verma-data-science/)  
 
 
 
 ---
 
 **Project:** Vendor Performance Analysis  
-**Tools:** Python | SQL | SQLite | Pandas | Power BI  
+**Tools:** Python | SQL | Pandas | Power BI  
